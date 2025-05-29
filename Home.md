@@ -337,7 +337,7 @@ parameters converted when you call :meth:`to`, etc.
 
 <a id="src.test_module.Module.__init__"></a>
 
-#### Module.\_\_init\_\_
+#### \_\_init\_\_
 
 ```python
 def __init__(*args, **kwargs) -> None
@@ -347,7 +347,7 @@ Initialize internal Module state, shared by both nn.Module and ScriptModule.
 
 <a id="src.test_module.Module.register_buffer"></a>
 
-#### Module.register\_buffer
+#### register\_buffer
 
 ```python
 def register_buffer(name: str,
@@ -385,7 +385,7 @@ Buffers can be accessed as attributes using given names.
 
 <a id="src.test_module.Module.register_parameter"></a>
 
-#### Module.register\_parameter
+#### register\_parameter
 
 ```python
 def register_parameter(name: str, param: Optional[Parameter]) -> None
@@ -406,7 +406,7 @@ The parameter can be accessed as an attribute using given name.
 
 <a id="src.test_module.Module.add_module"></a>
 
-#### Module.add\_module
+#### add\_module
 
 ```python
 def add_module(name: str, module: Optional["Module"]) -> None
@@ -424,7 +424,7 @@ The module can be accessed as an attribute using the given name.
 
 <a id="src.test_module.Module.register_module"></a>
 
-#### Module.register\_module
+#### register\_module
 
 ```python
 def register_module(name: str, module: Optional["Module"]) -> None
@@ -434,7 +434,7 @@ Alias for :func:`add_module`.
 
 <a id="src.test_module.Module.get_submodule"></a>
 
-#### Module.get\_submodule
+#### get\_submodule
 
 ```python
 def get_submodule(target: str) -> "Module"
@@ -492,7 +492,7 @@ used.
 
 <a id="src.test_module.Module.set_submodule"></a>
 
-#### Module.set\_submodule
+#### set\_submodule
 
 ```python
 def set_submodule(target: str, module: "Module", strict: bool = False) -> None
@@ -556,7 +556,7 @@ will be raised because ``net_b`` does not have a submodule named ``conv``.
 
 <a id="src.test_module.Module.get_parameter"></a>
 
-#### Module.get\_parameter
+#### get\_parameter
 
 ```python
 def get_parameter(target: str) -> "Parameter"
@@ -588,7 +588,7 @@ correctly specify ``target``.
 
 <a id="src.test_module.Module.get_buffer"></a>
 
-#### Module.get\_buffer
+#### get\_buffer
 
 ```python
 def get_buffer(target: str) -> "Tensor"
@@ -620,7 +620,7 @@ correctly specify ``target``.
 
 <a id="src.test_module.Module.get_extra_state"></a>
 
-#### Module.get\_extra\_state
+#### get\_extra\_state
 
 ```python
 def get_extra_state() -> Any
@@ -643,7 +643,7 @@ their serialized pickled form changes.
 
 <a id="src.test_module.Module.set_extra_state"></a>
 
-#### Module.set\_extra\_state
+#### set\_extra\_state
 
 ```python
 def set_extra_state(state: Any) -> None
@@ -662,7 +662,7 @@ found within the `state_dict`. Implement this function and a corresponding
 
 <a id="src.test_module.Module.apply"></a>
 
-#### Module.apply
+#### apply
 
 ```python
 def apply(fn: Callable[["Module"], None]) -> Self
@@ -707,7 +707,7 @@ Typical use includes initializing the parameters of a model
 
 <a id="src.test_module.Module.cuda"></a>
 
-#### Module.cuda
+#### cuda
 
 ```python
 def cuda(device: Optional[Union[int, device]] = None) -> Self
@@ -734,7 +734,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.ipu"></a>
 
-#### Module.ipu
+#### ipu
 
 ```python
 def ipu(device: Optional[Union[int, device]] = None) -> Self
@@ -761,7 +761,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.xpu"></a>
 
-#### Module.xpu
+#### xpu
 
 ```python
 def xpu(device: Optional[Union[int, device]] = None) -> Self
@@ -788,7 +788,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.mtia"></a>
 
-#### Module.mtia
+#### mtia
 
 ```python
 def mtia(device: Optional[Union[int, device]] = None) -> Self
@@ -815,7 +815,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.cpu"></a>
 
-#### Module.cpu
+#### cpu
 
 ```python
 def cpu() -> Self
@@ -832,7 +832,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.type"></a>
 
-#### Module.type
+#### type
 
 ```python
 def type(dst_type: Union[dtype, str]) -> Self
@@ -854,7 +854,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.float"></a>
 
-#### Module.float
+#### float
 
 ```python
 def float() -> Self
@@ -871,7 +871,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.double"></a>
 
-#### Module.double
+#### double
 
 ```python
 def double() -> Self
@@ -888,7 +888,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.half"></a>
 
-#### Module.half
+#### half
 
 ```python
 def half() -> Self
@@ -905,7 +905,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.bfloat16"></a>
 
-#### Module.bfloat16
+#### bfloat16
 
 ```python
 def bfloat16() -> Self
@@ -922,7 +922,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.to_empty"></a>
 
-#### Module.to\_empty
+#### to\_empty
 
 ```python
 def to_empty(*,
@@ -946,7 +946,7 @@ Move the parameters and buffers to the specified device without copying storage.
 
 <a id="src.test_module.Module.to"></a>
 
-#### Module.to
+#### to
 
 ```python
 def to(*args, **kwargs)
@@ -1041,7 +1041,7 @@ This method modifies the module in-place.
 
 <a id="src.test_module.Module.register_full_backward_pre_hook"></a>
 
-#### Module.register\_full\_backward\_pre\_hook
+#### register\_full\_backward\_pre\_hook
 
 ```python
 def register_full_backward_pre_hook(hook: Callable[["Module", _grad_t],
@@ -1091,7 +1091,7 @@ will raise an error.
 
 <a id="src.test_module.Module.register_backward_hook"></a>
 
-#### Module.register\_backward\_hook
+#### register\_backward\_hook
 
 ```python
 def register_backward_hook(
@@ -1112,7 +1112,7 @@ the behavior of this function will change in future versions.
 
 <a id="src.test_module.Module.register_full_backward_hook"></a>
 
-#### Module.register\_full\_backward\_hook
+#### register\_full\_backward\_hook
 
 ```python
 def register_full_backward_hook(hook: Callable[["Module", _grad_t, _grad_t],
@@ -1171,7 +1171,7 @@ will raise an error.
 
 <a id="src.test_module.Module.register_forward_pre_hook"></a>
 
-#### Module.register\_forward\_pre\_hook
+#### register\_forward\_pre\_hook
 
 ```python
 def register_forward_pre_hook(hook: Union[
@@ -1233,7 +1233,7 @@ hook(module, args, kwargs) -> None or a tuple of modified input and kwargs
 
 <a id="src.test_module.Module.register_forward_hook"></a>
 
-#### Module.register\_forward\_hook
+#### register\_forward\_hook
 
 ```python
 def register_forward_hook(hook: Union[
@@ -1293,7 +1293,7 @@ hook(module, args, kwargs, output) -> None or modified output
 
 <a id="src.test_module.Module.register_state_dict_post_hook"></a>
 
-#### Module.register\_state\_dict\_post\_hook
+#### register\_state\_dict\_post\_hook
 
 ```python
 def register_state_dict_post_hook(hook)
@@ -1308,7 +1308,7 @@ The registered hooks can modify the ``state_dict`` inplace.
 
 <a id="src.test_module.Module.register_state_dict_pre_hook"></a>
 
-#### Module.register\_state\_dict\_pre\_hook
+#### register\_state\_dict\_pre\_hook
 
 ```python
 def register_state_dict_pre_hook(hook)
@@ -1324,7 +1324,7 @@ call is made.
 
 <a id="src.test_module.Module.state_dict"></a>
 
-#### Module.state\_dict
+#### state\_dict
 
 ```python
 def state_dict(*args, destination=None, prefix="", keep_vars=False)
@@ -1377,7 +1377,7 @@ designed for end-users.
 
 <a id="src.test_module.Module.register_load_state_dict_pre_hook"></a>
 
-#### Module.register\_load\_state\_dict\_pre\_hook
+#### register\_load\_state\_dict\_pre\_hook
 
 ```python
 def register_load_state_dict_pre_hook(hook)
@@ -1395,7 +1395,7 @@ hook(module, state_dict, prefix, local_metadata, strict, missing_keys, unexpecte
 
 <a id="src.test_module.Module.register_load_state_dict_post_hook"></a>
 
-#### Module.register\_load\_state\_dict\_post\_hook
+#### register\_load\_state\_dict\_post\_hook
 
 ```python
 def register_load_state_dict_post_hook(hook)
@@ -1428,7 +1428,7 @@ clearing out both missing and unexpected keys will avoid an error.
 
 <a id="src.test_module.Module.load_state_dict"></a>
 
-#### Module.load\_state\_dict
+#### load\_state\_dict
 
 ```python
 def load_state_dict(state_dict: Mapping[str, Any],
@@ -1479,7 +1479,7 @@ the call to :attr:`load_state_dict` unless
 
 <a id="src.test_module.Module.parameters"></a>
 
-#### Module.parameters
+#### parameters
 
 ```python
 def parameters(recurse: bool = True) -> Iterator[Parameter]
@@ -1510,7 +1510,7 @@ This is typically passed to an optimizer.
 
 <a id="src.test_module.Module.named_parameters"></a>
 
-#### Module.named\_parameters
+#### named\_parameters
 
 ```python
 def named_parameters(
@@ -1544,7 +1544,7 @@ Return an iterator over module parameters, yielding both the name of the paramet
 
 <a id="src.test_module.Module.buffers"></a>
 
-#### Module.buffers
+#### buffers
 
 ```python
 def buffers(recurse: bool = True) -> Iterator[Tensor]
@@ -1573,7 +1573,7 @@ Return an iterator over module buffers.
 
 <a id="src.test_module.Module.named_buffers"></a>
 
-#### Module.named\_buffers
+#### named\_buffers
 
 ```python
 def named_buffers(
@@ -1606,7 +1606,7 @@ Return an iterator over module buffers, yielding both the name of the buffer as 
 
 <a id="src.test_module.Module.children"></a>
 
-#### Module.children
+#### children
 
 ```python
 def children() -> Iterator["Module"]
@@ -1620,7 +1620,7 @@ Return an iterator over immediate children modules.
 
 <a id="src.test_module.Module.named_children"></a>
 
-#### Module.named\_children
+#### named\_children
 
 ```python
 def named_children() -> Iterator[tuple[str, "Module"]]
@@ -1641,7 +1641,7 @@ Return an iterator over immediate children modules, yielding both the name of th
 
 <a id="src.test_module.Module.modules"></a>
 
-#### Module.modules
+#### modules
 
 ```python
 def modules() -> Iterator["Module"]
@@ -1674,7 +1674,7 @@ Return an iterator over all modules in the network.
 
 <a id="src.test_module.Module.named_modules"></a>
 
-#### Module.named\_modules
+#### named\_modules
 
 ```python
 def named_modules(memo: Optional[set["Module"]] = None,
@@ -1717,7 +1717,7 @@ Return an iterator over all modules in the network, yielding both the name of th
 
 <a id="src.test_module.Module.train"></a>
 
-#### Module.train
+#### train
 
 ```python
 def train(mode: bool = True) -> Self
@@ -1742,7 +1742,7 @@ etc.
 
 <a id="src.test_module.Module.eval"></a>
 
-#### Module.eval
+#### eval
 
 ```python
 def eval() -> Self
@@ -1766,7 +1766,7 @@ See :ref:`locally-disable-grad-doc` for a comparison between
 
 <a id="src.test_module.Module.requires_grad_"></a>
 
-#### Module.requires\_grad\_
+#### requires\_grad\_
 
 ```python
 def requires_grad_(requires_grad: bool = True) -> Self
@@ -1795,7 +1795,7 @@ See :ref:`locally-disable-grad-doc` for a comparison between
 
 <a id="src.test_module.Module.zero_grad"></a>
 
-#### Module.zero\_grad
+#### zero\_grad
 
 ```python
 def zero_grad(set_to_none: bool = True) -> None
@@ -1812,7 +1812,7 @@ See similar function under :class:`torch.optim.Optimizer` for more context.
 
 <a id="src.test_module.Module.share_memory"></a>
 
-#### Module.share\_memory
+#### share\_memory
 
 ```python
 def share_memory() -> Self
@@ -1822,7 +1822,7 @@ See :meth:`torch.Tensor.share_memory_`.
 
 <a id="src.test_module.Module.extra_repr"></a>
 
-#### Module.extra\_repr
+#### extra\_repr
 
 ```python
 def extra_repr() -> str
@@ -1836,7 +1836,7 @@ strings are acceptable.
 
 <a id="src.test_module.Module.compile"></a>
 
-#### Module.compile
+#### compile
 
 ```python
 def compile(*args, **kwargs)
